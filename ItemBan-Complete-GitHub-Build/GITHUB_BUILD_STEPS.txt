@@ -1,0 +1,22 @@
+SIMPLE GITHUB STEPS
+
+1. Go to https://github.com
+2. Sign in.
+3. Click the + button in the top-right.
+4. Click New repository.
+5. Name it ItemBan.
+6. Click Create repository.
+7. Click uploading an existing file.
+8. Extract this ZIP on your computer.
+9. Drag ALL extracted files/folders into GitHub.
+10. Click Commit changes.
+11. Click the Actions tab.
+12. Click Build ItemBan JAR.
+13. Click Run workflow.
+14. Wait for it to finish.
+15. Click the finished build run.
+16. Download ItemBan-JAR.
+17. Unzip ItemBan-JAR.
+18. Put itemban-1.0.0.jar into your server mods folder.
+19. Restart the server.
+20. Run /itemban minecraft:elytra in game.

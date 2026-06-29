@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "itemban",
+  "version": "${version}",
+  "name": "ItemBan",
+  "description": "Simple server-side item banning commands for Fabric servers.",
+  "authors": ["S Dimart", "ChatGPT"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "server": [
+      "net.sdimart.itemban.ItemBanMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
